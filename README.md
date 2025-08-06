@@ -1,0 +1,2 @@
+# malicious-scripts
+web
